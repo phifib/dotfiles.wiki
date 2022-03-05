@@ -1,6 +1,13 @@
 注意：本文内容适用于 Tmux 2.3 及以上的版本，但是绝大部分的特性低版本也都适用，鼠标支持、VI 模式、插件管理在低版本可能会与本文不兼容。
 
 # Tmux 快捷键 & 速查表 & 简明教程
+划分上下两个窗格：
+
+    tmux split-window  
+    
+划分左右两个窗格：
+
+    tmux split-window -h 
 
 启动新会话：
 
@@ -24,6 +31,11 @@
 
 <a name="killWindow"></a>关闭某个窗口：
    tmux kill-window -t 2 (关闭当前tmux的第2个窗口)
+   
+##### 注意：有的时候你修改了配置，想要让其生效，可以使用下面两种方法：
+>关闭tmux服务器:tmux ls killall tmux
+>tmux source ~/.tmux.conf
+
 
 # 在 Tmux 中，按下 Tmux 前缀 `ctrl+b`，然后：
 
