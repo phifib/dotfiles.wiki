@@ -22,6 +22,9 @@
 
     tmux ls | grep : | cut -d. -f1 | awk '{print substr($1, 0, length($1)-1)}' | xargs kill
 
+<a name="killWindow"></a>关闭某个窗口：
+   tmux kill-window -t 2 (关闭当前tmux的第2个窗口)
+
 # 在 Tmux 中，按下 Tmux 前缀 `ctrl+b`，然后：
 
 ## 会话
